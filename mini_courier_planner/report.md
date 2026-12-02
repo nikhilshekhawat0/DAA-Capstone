@@ -3,7 +3,7 @@
 **Course:** Design & Analysis of Algorithms (ETCCDA302)  
 **Project:** Mini-Courier Planner  
 **Implementation:** Python
-**Author:** Rishika
+**Author:** Nikhil Singh
 
 ## 1. Problem definition
 The system receives a list of parcels and a weighted road network. It prioritizes parcels, chooses the most valuable set that fits within the vehicle's weight capacity, and produces an approximate delivery tour beginning and ending at the warehouse.
